@@ -1,0 +1,207 @@
+{
+  "heading": "G9_Adverbs-II",
+  "topics": [
+    {
+      "heading": "Adverbs-II",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "Which of the following sentences is using a sentence adverb?"
+    ],
+    "options": [
+      { "text": "The athlete jumped remarkably high during the competition." },
+      { "text": "Admittedly, the plan had several significant flaws." },
+      { "text": "The employee worked diligently on the assigned task." },
+      { "text": "The flowers bloomed beautifully in the spring garden." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "Identify the sentence that uses a mitigator:"
+    ],
+    "options": [
+      { "text": "The recipe produced absolutely delicious results." },
+      { "text": "The witness hardly saw anything suspicious that night." },
+      { "text": "The performance was utterly flawless from start to finish." },
+      { "text": "The machine consistently performed at peak efficiency." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Which of the following sentences is NOT using a sentence adverb?"
+    ],
+    "options": [
+      { "text": "Fortunately, the emergency services arrived in time." },
+      { "text": "He accidentally spilled coffee on his important documents." },
+      { "text": "Regrettably, the event was postponed indefinitely." },
+      { "text": "Reportedly, the company plans to expand next year." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "Pick the odd one out."
+    ],
+    "options": [
+      { "text": "The study entirely confirmed the initial hypothesis." },
+      { "text": "The renovation somewhat improved the property value." },
+      { "text": "The presentation was absolutely engaging for the audience." },
+      { "text": "The treatment fully restored his mobility." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Which sentence contains an intensifier?"
+    ],
+    "options": [
+      { "text": "The student reluctantly attended the morning meeting." },
+      { "text": "The government partly supported the environmental initiative." },
+      { "text": "She thoroughly investigated every aspect of the case." },
+      { "text": "He moderately enjoyed the documentary film." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "Which of the following is using a sentence adverb?"
+    ],
+    "options": [
+      { "text": "The storm raged wildly throughout the entire night." },
+      { "text": "Undoubtedly, the artist created a masterpiece." },
+      { "text": "The students walked quietly past the sleeping infant." },
+      { "text": "The company expanded rapidly in international markets." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "Pick the odd one out."
+    ],
+    "options": [
+      { "text": "The contract was rather vague in its terms." },
+      { "text": "The solution only partially addressed the problem." },
+      { "text": "He entirely committed himself to the new project." },
+      { "text": "The results marginally improved from last quarter." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "Which of the following is using either an intensifier or a mitigator?"
+    ],
+    "options": [
+      { "text": "The runner swiftly crossed the finish line." },
+      { "text": "The proposal was practically approved by the board." },
+      { "text": "She spoke articulately about the controversial topic." },
+      { "text": "The child obediently followed the teacher's instructions." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "Which of the following uses both a sentence adverb and a mitigator?"
+    ],
+    "options": [
+      { "text": "Clearly, the results were only moderately successful." },
+      { "text": "The dancer moved gracefully across the stage floor." },
+      { "text": "She loudly announced the somewhat unexpected news." },
+      { "text": "The analysis revealed vastly superior findings overall." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "Which sentence correctly uses a mitigator?"
+    ],
+    "options": [
+      { "text": "The technology barely enhanced productivity levels." },
+      { "text": "They absolutely resolved the persistent conflict." },
+      { "text": "The renovation completely transformed the old space." },
+      { "text": "He entirely doubted the legitimacy of the claim." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "Complete the following sentence using the most appropriate word:<br>During the serious assembly, a group of students could be heard __________ at the back, unable to control their laughter despite repeated warnings from the teacher."
+    ],
+    "options": [
+      { "text": "Peripatetic" },
+      { "text": "Tittering" },
+      { "text": "Incontinent" },
+      { "text": "Visitant" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "What is the meaning of the word <u><i>peripatetic</i></u>?"
+    ],
+    "options": [
+      { "text": "Unable to control emotions or actions" },
+      { "text": "Occurring at irregular intervals" },
+      { "text": "Characterised by travelling from place to place" },
+      { "text": "A temporary visitor or guest" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "Complete the following sentence using the correct word:<br>The old lighthouse flashed __________ throughout the storm, appearing briefly through the fog before disappearing again into darkness."
+    ],
+    "options": [
+      { "text": "Commingled" },
+      { "text": "Intermittently" },
+      { "text": "Mignonette" },
+      { "text": "Tittering" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "What does the word <u><i>commingled</i></u> most nearly mean?"
+    ],
+    "options": [
+      { "text": "Laughed quietly and repeatedly" },
+      { "text": "Visited briefly and unexpectedly" },
+      { "text": "Mixed or blended together" },
+      { "text": "Unable to restrain behaviour" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "Complete the following sentence using the most suitable word:<br>The air in the evening garden was filled with the delicate scent of __________, which had been planted along the stone pathway for its fragrance rather than its appearance."
+    ],
+    "options": [
+      { "text": "Visitant" },
+      { "text": "Incontinent" },
+      { "text": "Mignonette" },
+      { "text": "Peripatetic" }
+    ],
+    "answer": 2
+  }
+]
+
+
+    }
+  ]
+}
